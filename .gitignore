@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+coverage/
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# NestJS
+backend/node_modules/
+backend/dist/
+
+# TypeScript
+*.tsbuildinfo
